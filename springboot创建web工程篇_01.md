@@ -1,6 +1,6 @@
 
 # springboot创建web工程
-[toc]
+
 
 ## 1 搭建简单的springboot的项目
 导入依赖
